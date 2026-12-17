@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="522" viewBox="0 0 700 522">
+<style>text{font-family:Helvetica,Arial,sans-serif;font-size:12px;fill:#000}.t{font-weight:bold;text-anchor:middle}.b{font-weight:bold}.k{text-anchor:middle}.pk{font-weight:bold;text-decoration:underline}</style>
+<rect width="700" height="522" fill="#fff"/>
+<polyline points="275.0,99.0 198.0,99.0 198.0,73.0 150.0,73.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="262.0" y1="99.0" x2="275.0" y2="92.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="262.0" y1="99.0" x2="275.0" y2="99.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="262.0" y1="99.0" x2="275.0" y2="106.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<circle cx="256.0" cy="99.0" r="4.5" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="157.0" y1="66.0" x2="157.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="163.0" y1="66.0" x2="163.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<polyline points="520.0,73.0 395.0,73.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="507.0" y1="73.0" x2="520.0" y2="66.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="507.0" y1="73.0" x2="520.0" y2="73.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="507.0" y1="73.0" x2="520.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="502.0" y1="66.0" x2="502.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="402.0" y1="66.0" x2="402.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="408.0" y1="66.0" x2="408.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<polyline points="260.0,323.0 212.0,323.0 212.0,73.0 275.0,73.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="247.0" y1="323.0" x2="260.0" y2="316.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="247.0" y1="323.0" x2="260.0" y2="323.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="247.0" y1="323.0" x2="260.0" y2="330.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<circle cx="241.0" cy="323.0" r="4.5" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="268.0" y1="66.0" x2="268.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<line x1="262.0" y1="66.0" x2="262.0" y2="80.0" stroke="#000" stroke-width="1.2" fill="none"/>
+<rect x="30.0" y="30.0" width="120" height="108" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="90.0" y="49.0" class="t">seller</text>
+<line x1="30.0" y1="60.0" x2="150.0" y2="60.0" stroke="#000" stroke-width="1.2"/>
+<line x1="62.0" y1="60.0" x2="62.0" y2="138.0" stroke="#000" stroke-width="1"/>
+<line x1="30.0" y1="86.0" x2="150.0" y2="86.0" stroke="#000" stroke-width="1.2"/>
+<text x="46.0" y="77.0" class="k b">PK</text>
+<text x="69.0" y="77.0" class="pk">id</text>
+<text x="69.0" y="103.0">name</text>
+<text x="69.0" y="129.0">weight</text>
+<rect x="275.0" y="30.0" width="120" height="160" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="335.0" y="49.0" class="t">listing</text>
+<line x1="275.0" y1="60.0" x2="395.0" y2="60.0" stroke="#000" stroke-width="1.2"/>
+<line x1="307.0" y1="60.0" x2="307.0" y2="190.0" stroke="#000" stroke-width="1"/>
+<line x1="275.0" y1="86.0" x2="395.0" y2="86.0" stroke="#000" stroke-width="1.2"/>
+<text x="291.0" y="77.0" class="k b">PK</text>
+<text x="314.0" y="77.0" class="pk">id</text>
+<text x="291.0" y="103.0" class="k">FK</text>
+<text x="314.0" y="103.0">seller_id</text>
+<text x="314.0" y="129.0">title</text>
+<text x="314.0" y="155.0">status</text>
+<text x="314.0" y="181.0">posted_at</text>
+<rect x="520.0" y="30.0" width="150" height="108" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="595.0" y="49.0" class="t">price_history</text>
+<line x1="520.0" y1="60.0" x2="670.0" y2="60.0" stroke="#000" stroke-width="1.2"/>
+<line x1="576.0" y1="60.0" x2="576.0" y2="138.0" stroke="#000" stroke-width="1"/>
+<line x1="520.0" y1="112.0" x2="670.0" y2="112.0" stroke="#000" stroke-width="1.2"/>
+<text x="548.0" y="77.0" class="k b">PK, FK</text>
+<text x="583.0" y="77.0" class="pk">listing_id</text>
+<text x="548.0" y="103.0" class="k b">PK</text>
+<text x="583.0" y="103.0" class="pk">effective_at</text>
+<text x="583.0" y="129.0">price_cents</text>
+<rect x="260.0" y="254.0" width="150" height="238" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="335.0" y="273.0" class="t">purchase_order</text>
+<line x1="260.0" y1="284.0" x2="410.0" y2="284.0" stroke="#000" stroke-width="1.2"/>
+<line x1="292.0" y1="284.0" x2="292.0" y2="492.0" stroke="#000" stroke-width="1"/>
+<line x1="260.0" y1="310.0" x2="410.0" y2="310.0" stroke="#000" stroke-width="1.2"/>
+<text x="276.0" y="301.0" class="k b">PK</text>
+<text x="299.0" y="301.0" class="pk">id</text>
+<text x="276.0" y="327.0" class="k">FK</text>
+<text x="299.0" y="327.0">listing_id</text>
+<text x="299.0" y="353.0">buyer_email</text>
+<text x="299.0" y="379.0">status</text>
+<text x="299.0" y="405.0">final_price_cents</text>
+<text x="276.0" y="431.0" class="k">U</text>
+<text x="299.0" y="431.0">idempotency_key</text>
+<text x="299.0" y="457.0">created_at</text>
+<text x="299.0" y="483.0">completed_at</text>
+</svg>

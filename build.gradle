@@ -1,0 +1,41 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '4.2.0'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.marketplace'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+// Spring Boot 统一管理版本，所以下面不用写版本号。后面的阶段要用新库时再加。
+dependencies {
+    // 阶段 1
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'     // 接收网址请求
+    implementation 'org.springframework.boot:spring-boot-starter-jdbc'       // 用 JdbcClient 写 SQL，自带连接池
+    implementation 'org.springframework.boot:spring-boot-starter-validation' // 检查请求参数
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'   // 健康检查和指标
+    implementation 'org.springframework.boot:spring-boot-starter-flyway'     // 管理表结构变更
+    implementation 'org.flywaydb:flyway-database-postgresql'                 // 让 Flyway 支持 PostgreSQL
+    runtimeOnly 'org.postgresql:postgresql'                                  // 数据库驱动
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-jdbc-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-validation-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-actuator-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-flyway-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

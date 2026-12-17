@@ -1,0 +1,87 @@
+{
+  "name": "er-phase-1",
+  "columns": 3,
+  "relations": [
+    {
+      "name": "seller",
+      "at": [
+        0,
+        0
+      ],
+      "attrs": [
+        {
+          "name": "id",
+          "pk": true
+        },
+        "name",
+        "weight"
+      ]
+    },
+    {
+      "name": "listing",
+      "at": [
+        1,
+        0
+      ],
+      "attrs": [
+        {
+          "name": "id",
+          "pk": true
+        },
+        {
+          "name": "seller_id",
+          "fk": "seller.id"
+        },
+        "title",
+        "status",
+        "posted_at"
+      ]
+    },
+    {
+      "name": "price_history",
+      "at": [
+        2,
+        0
+      ],
+      "attrs": [
+        {
+          "name": "listing_id",
+          "pk": true,
+          "fk": "listing.id",
+          "many": "1..*"
+        },
+        {
+          "name": "effective_at",
+          "pk": true
+        },
+        "price_cents"
+      ]
+    },
+    {
+      "name": "purchase_order",
+      "at": [
+        1,
+        1
+      ],
+      "attrs": [
+        {
+          "name": "id",
+          "pk": true
+        },
+        {
+          "name": "listing_id",
+          "fk": "listing.id"
+        },
+        "buyer_email",
+        "status",
+        "final_price_cents",
+        {
+          "name": "idempotency_key",
+          "u": "U"
+        },
+        "created_at",
+        "completed_at"
+      ]
+    }
+  ]
+}

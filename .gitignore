@@ -1,0 +1,26 @@
+# Personal study notes, not part of the project
+docs/learning/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+HELP.md
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+bin/
+out/
+
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings
+.DS_Store
