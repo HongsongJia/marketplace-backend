@@ -1,3 +1,8 @@
 spring:
   application:
     name: marketplace-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/marketplace
+    username: app
+    password: local-dev-only

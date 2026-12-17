@@ -1,0 +1,16 @@
+services:                                       # 要跑的容器列表
+  db:                                           # 这个容器叫 db，后面命令里会用到这个名字
+    image: postgres:18-alpine                   # PostgreSQL 18 的镜像；alpine 是体积小的版本
+    environment:                                # 容器第一次启动时，用这三项建库、建用户
+      POSTGRES_DB: marketplace
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: local-dev-only         # 只在本机用，所以可以写在文件里
+    ports: ["127.0.0.1:5432:5432"]              # 本机 5432 转到容器 5432；写 127.0.0.1 是只让你自己的电脑连
+    volumes: ["db-data:/var/lib/postgresql"]    # 数据存在 db-data 卷里，容器删了数据也还在
+    healthcheck:                                # Docker 每 3 秒问一次"数据库能连了吗"
+      test: ["CMD-SHELL", "pg_isready -U app -d marketplace"]
+      interval: 3s
+      retries: 10
+
+volumes:
+  db-data:                                      # 声明上面用到的卷

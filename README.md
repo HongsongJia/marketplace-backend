@@ -2,7 +2,7 @@
 
 Multi-tenant marketplace backend that isolates noisy sellers under overload and resumes in-flight workflows after server crashes.
 
-> **Status: project skeleton.** Dependencies are set up, but no features are built yet. Everything below describes the plan, and measured results will be added as each phase is finished.
+> **Status: phase 1 in progress.** The app starts and connects to PostgreSQL, and Flyway creates the core tables. No API endpoints yet. Everything below describes the plan, and measured results will be added as each phase is finished.
 
 ## Problems
 
@@ -56,13 +56,25 @@ PostgreSQL 18, Prometheus, Grafana, and Toxiproxy will run in containers. Gradle
 
 ## Running locally
 
-Install the dependencies and compile:
+Start PostgreSQL in Docker:
 
 ```bash
-./gradlew compileJava
+docker compose up -d
 ```
 
-The application does not start yet because the database is not configured. That comes next in phase 1.
+Start the application. Flyway creates the tables on first start:
+
+```bash
+./gradlew bootRun
+```
+
+Check that the app can reach the database:
+
+```bash
+curl localhost:8080/actuator/health
+```
+
+It should return `"status":"UP"`. The database password in `compose.yaml` and `application.yaml` is for local development only.
 
 ## Known limits
 
